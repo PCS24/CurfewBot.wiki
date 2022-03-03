@@ -12,7 +12,7 @@ Next, we'll **configure the roles**. Does your server have a **Member** role? Ma
 ```/config target-roles add @your-role-here```<br>
 This should _only_ be used on roles that many members have with the `View Channels` permission enabled in the role settings. Otherwise, there is no use to this.
 
-Are there any roles present in a lot of channels that should still have access to those channels during lockdowns? Maybe your bot roles or staff roles? For each of those roles, run the following command:
+Are there any roles present in a lot of channels that should still have access to those channels during lockdowns? Maybe your bot roles or staff roles? For each of those roles, run the following command:<br>
 ```/config ignored-roles add @your-role-here```<br>
 Each of the ignored roles will not have their overwrites affected in any channel during lockdowns. This makes lockdowns and reopenings faster, by the way!
 
