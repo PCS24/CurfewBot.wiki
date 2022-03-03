@@ -24,4 +24,4 @@ Finally, we'll **enable the synced calendar**. This is the automatic lockdown/re
 ```/config calendar get```<br>
 You should now see a message that says automatic lockdowns and reopenings are enabled. 
 
-That's all! You might want to look at the full reference guide below to read about the more complicated configuration options. If you have any questions, reach out to the developers.
+That's all! You might want to look at the [full reference guide](https://github.com/PCS24/CurfewBot/wiki/Detailed-Config-Reference) to read about the more complicated configuration options. If you have any questions, reach out to the developers.
