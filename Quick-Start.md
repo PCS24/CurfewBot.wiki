@@ -1,5 +1,5 @@
-# Quick Start
-While the lengthy reference further below may seem daunting, setting up CurfewBot is quite simple.
+While the lengthy reference further below may seem daunting, setting up CurfewBot is quite simple. <br>
+Make sure you have **administrator permissions** in your server before trying these commands.
 
 First, let's **enable logging**. Logging is important in case something goes wrong with a lockdown or reopening. You may be able to restore your server to its normal state.<br>
 If you don't have a server log channel already, create one. Then, use the commands below.<br>
